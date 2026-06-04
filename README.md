@@ -14,7 +14,7 @@ To create an awareness webpage highlighting the NGO's mission, projects, social 
 * Project showcase:
 
   * Project Seva
-  * Bachpanshala
+  * Project Bachpanshala
   * Project Jeev
   * Project Udaan
   * Project Prakriti
